@@ -28,7 +28,7 @@ def markdown(book: dict) -> str:
             if i == 0 and cls == "h" and text.rstrip(" :.") == (ch["title"] or "").rstrip(" :."):
                 continue
             # A line of the book may open with a sign Markdown reads as its own.
-            text = re.sub(r"^([#>+*-]|\d+[.)])(?=\s|$)", r"\\\1", text) if text != "***" else text
+            text = re.sub(r"^([#>+*-]|[0-9]+[.)])(?=\s|$)", r"\\\1", text) if text != "***" else text
             out.append(f"### {text}" if cls == "h" else f"**{text}**" if cls == "who" else text)
         out += [f"[^{base + n}]: {t}" for n, (_, t) in enumerate(ch["notes"], 1)]
         base += len(ch["notes"])
