@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+.venv*/
+.hf/
+# Of a job only what a person decided is kept; the scans and everything made from them stay on the computer.
+/jobs/*/find.out
+/jobs/*/found.json
+/jobs/*/pdf
+/jobs/*/library/
+/jobs/*/work/
+/jobs/*/proof/
+/jobs/*/answers/
+/jobs/*/draft/
+/jobs/*/out/

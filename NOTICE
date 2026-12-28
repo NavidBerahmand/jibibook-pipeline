@@ -1,0 +1,12 @@
+Jibibook pipeline
+Copyright 2026 Jibibook
+
+The code is licensed under the GNU Affero General Public License, version 3 (LICENSE), except for the parts below.
+
+Under the Apache License 2.0 (LICENSES/Apache-2.0.txt), taken from Ketab OCR (https://github.com/iw4p/ketab-ocr),
+Copyright 2026 iw4p:
+- model/ft4.onnx and model/ft4.safetensors: Ketab OCR's v9 line reader, fine-tuned further by us on lines of Persian
+  letterpress books.
+- training/train.py: Ketab OCR's train/finetune.py, changed to keep line images as uint8 and to report progress.
+
+Under the SIL Open Font License 1.1 (fonts/Parastoo-OFL.txt): fonts/Parastoo*.woff2, the Parastoo font.

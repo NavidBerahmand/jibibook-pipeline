@@ -1,0 +1,24 @@
+{
+ "author": "صادق هدایت",
+ "books": {
+  "haji-agha": {"title": "حاجی آقا", "author": "صادق هدایت"},
+  "vagh-vagh-sahab": {"title": "وغ‌وغ ساهاب", "author": "صادق هدایت و مسعود فرزاد"},
+  "boof-e-kour": {"title": "بوف کور", "author": "صادق هدایت"},
+  "zende-be-gur": {"title": "زنده به گور", "author": "صادق هدایت"},
+  "parvin": {"title": "پروین دختر ساسان", "author": "صادق هدایت"},
+  "se-ghatre-khun": {"title": "سه قطره خون", "author": "صادق هدایت"},
+  "sayeh-roshan": {"title": "سایه روشن", "author": "صادق هدایت"},
+  "alaviyeh-khanom": {"title": "علویه خانم", "author": "صادق هدایت"},
+  "maziar": {"title": "مازیار", "author": "صادق هدایت", "scan": "../overlay-fa/work/maziar/pages", "mirror": true},
+  "sag-e-velgard": {"title": "سگ ولگرد", "author": "صادق هدایت"},
+  "karnameh-ardeshir": {"title": "زند وهومن یسن و کارنامهٔ اردشیر بابکان", "author": "صادق هدایت", "scan": "../overlay-fa/work/karnameh-ardeshir/pages", "mirror": true},
+  "afsane-afarinesh": {"title": "افسانهٔ آفرینش", "author": "صادق هدایت"},
+  "gorouh-e-mahkumin": {"title": "گروه محکومین و پیام کافکا", "author": "فرانتس کافکا، ترجمهٔ صادق هدایت"},
+  "masakh": {"title": "مسخ", "author": "فرانتس کافکا، ترجمهٔ صادق هدایت"},
+  "toop-e-morvari": {"title": "توپ مرواری", "author": "صادق هدایت"},
+  "al-besat": {"title": "البعثة الاسلامیة الی البلاد الافرنجیة", "author": "صادق هدایت", "scan": "../overlay-fa/work/al-besat/pages", "mirror": true},
+  "chand-dastan": {"title": "چند داستان", "author": "صادق هدایت"},
+  "gerakus": {"title": "گراکوس شکارچی و داستان‌های دیگر", "author": "ترجمهٔ صادق هدایت"},
+  "neveshteha-ye-parakande": {"title": "نوشته‌های پراکنده", "author": "صادق هدایت"}
+ }
+}

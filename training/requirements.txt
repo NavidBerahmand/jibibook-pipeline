@@ -1,0 +1,6 @@
+# training a new reader (Python 3.12, Apple GPU)
+ketab-ocr==1.6.1
+torch==2.15.0
+onnx==1.23.2
+onnxscript==0.7.2
+safetensors==0.8.0
