@@ -2,7 +2,7 @@
 
 روش و ابزار ساختن کتاب الکترونیکی تمیز از اسکن کتاب‌های چاپ سربی فارسی: خواندن، نمونه‌خوانی از روی اسکن، تمیز کردن و ساختن `EPUB`. کتاب‌های [jibibook.com](https://jibibook.com) با همین روش آماده شده‌اند.
 
-*Tools and method for turning scans of Persian letterpress books into clean text and EPUB: OCR (Ketab with our fine-tuned reader), proofreading against the scan with Claude Code, clean-up, chapters, EPUB and Markdown. The documentation is in Persian; the code comments are in English.*
+*Tools and method for turning scans of Persian letterpress books into clean text and EPUB: OCR (Ketab with our fine-tuned reader), proofreading against the scan with Claude Code, clean-up, chapters, EPUB and Markdown. It includes a Claude Code skill, `/persian-book`, that drives the whole process. The documentation is in Persian; the code comments are in English.*
 
 این‌ها در این مخزن نیستند: سایت و کتاب‌خوان، طراحی جلدها، اسکن کتاب‌ها. متن کتاب‌های آماده در مخزن [jibibook-texts](https://github.com/NavidBerahmand/jibibook-texts) است.
 
@@ -23,6 +23,16 @@
 | ۱۱ | ساختن `EPUB` و `Markdown` | `epub`، `export` |
 
 هر دستور این شکل را دارد: `./run.sh JOB STEP [ID ...]`. اگر `ID` ندهید، روی همهٔ کتاب‌های آن کار اجرا می‌شود.
+
+## با `skill` در `Claude Code`
+
+این مخزن یک `skill` برای `Claude Code` دارد که همین مرحله‌ها را با شما پیش می‌برد: [.claude/skills/persian-book/SKILL.md](.claude/skills/persian-book/SKILL.md). مخزن را بگیرید، پوشه‌اش را در `Claude Code` باز کنید و بنویسید:
+
+```text
+/persian-book نشانی فایل PDF یا نام کتاب
+```
+
+یا فقط بگویید «از این اسکن کتاب بساز». پیش از نمونه‌خوانی، که از سهمیهٔ اکانت شما خرج می‌کند، از شما می‌پرسد.
 
 ## راه‌اندازی، فقط بار اول
 
