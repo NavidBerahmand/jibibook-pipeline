@@ -5,6 +5,8 @@ The code is licensed under the GNU Affero General Public License, version 3 (LIC
 
 Under the Apache License 2.0 (LICENSES/Apache-2.0.txt), taken from Ketab OCR (https://github.com/iw4p/ketab-ocr),
 Copyright 2026 iw4p:
+- model/ft5.onnx and model/ft5.safetensors: Ketab OCR's v11 line reader, fine-tuned further by us on lines of Persian
+  letterpress books.
 - model/ft4.onnx and model/ft4.safetensors: Ketab OCR's v9 line reader, fine-tuned further by us on lines of Persian
   letterpress books.
 - training/train.py: Ketab OCR's train/finetune.py, changed to keep line images as uint8 and to report progress.

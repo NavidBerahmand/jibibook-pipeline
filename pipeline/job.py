@@ -37,7 +37,7 @@ if not (JOB / "job.json").exists():
 CONF = json.loads((JOB / "job.json").read_text(encoding="utf-8"))
 AUTHOR, BOOKS = CONF["author"], CONF["books"]
 PDF, LIB, WORK, PROOF, ANSWERS, DRAFT = (JOB / d for d in ("pdf", "library", "work", "proof", "answers", "draft"))
-MODEL = Path(os.environ.get("KETAB_READER") or ROOT / "model" / "ft4.onnx")
+MODEL = Path(os.environ.get("KETAB_READER") or ROOT / "model" / "ft5.onnx")
 SITE = Path(os.environ.get("JIBIBOOK_TEXTS") or ROOT.parent / "jibibook-texts")  # finished books, library/<id>/text.json: a clone of jibibook-texts
 
 
