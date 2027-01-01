@@ -1,11 +1,11 @@
-"""Read a book's page images with Ketab OCR (pip ketab-ocr) and our own line reader, model/ft4.onnx.
+"""Read a book's page images with Ketab OCR (pip ketab-ocr) and our own line reader, model/ft5.onnx.
 
-Ketab finds the layout and the lines; ft4 is its reader fine-tuned on damaged letterpress and on the Hedayat books'
-corrected lines (training/). Each line keeps Ketab's role (body, heading, footnote, header, pagenum, ...) so tidy.py
+Ketab finds the layout and the lines; ft5 is its reader (v11) fine-tuned on damaged letterpress and on the Hedayat
+books' corrected lines (training/). Each line keeps Ketab's role (body, heading, footnote, header, pagenum, ...) so tidy.py
 can leave out running heads and folios by role; word boxes come from the reader's own letter positions
 (ketab_words.py). Writes raw.json, and raw-ocr.json, the same reading kept as it was before stops.py and the like.
 
-usage: read.py [ID ...]      KETAB_READER=stock reads with Ketab's own reader
+usage: read.py [ID ...]      KETAB_READER=stock reads with Ketab's own reader, KETAB_READER=model/ft4.onnx with the one before
 """
 import dataclasses
 import json
